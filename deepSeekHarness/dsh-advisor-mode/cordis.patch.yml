@@ -1,0 +1,14 @@
+- insert:
+    - id: advisor-mode
+      name: '@local/dsh-advisor-mode'
+      config:
+        enabled: true
+        mode: on-demand
+        provider: minimax-cn
+        model: MiniMax-M3.1-Flash
+        reasoningEffort: ''
+        reviewEverySteps: 10
+        reviewBeforeFinal: true
+        maxTokens: 4096
+        timeoutMs: 60000
+        maxHistoryChars: 80000

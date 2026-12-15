@@ -1,0 +1,10 @@
+<svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path d="M8 7.5H28C29.6569 7.5 31 8.84315 31 10.5V23.5C31 25.1569 29.6569 26.5 28 26.5H17.5L10.5 32V26.5H8C6.34315 26.5 5 25.1569 5 23.5V10.5C5 8.84315 6.34315 7.5 8 7.5Z" fill="url(#advisor-gradient)"/>
+  <path d="M11.5 17.5L15.5 21.5L24.5 12.5" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <defs>
+    <linearGradient id="advisor-gradient" x1="7" y1="7.5" x2="29" y2="28" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6CC7B8"/>
+      <stop offset="1" stop-color="#4A65E8"/>
+    </linearGradient>
+  </defs>
+</svg>

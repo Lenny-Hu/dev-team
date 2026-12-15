@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Advisor mode",
+    "description": "Adds a configurable read-only advisor model. Open Settings → Advisor mode to choose an existing provider/model, then use on-demand advisor() consultations, periodic reviews, or both. Each review sends a bounded conversation snapshot to the selected model and costs extra tokens; the advisor has no tools and the main agent remains responsible for execution and verification."
+  }
+}

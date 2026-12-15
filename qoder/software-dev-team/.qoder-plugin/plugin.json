@@ -1,0 +1,30 @@
+{
+  "name": "software-dev-team",
+  "displayName": "软件开发团队",
+  "version": "0.1.0",
+  "description": "召唤一支由交付总监带队的软件开发团队：产品经理定需求与验收标准、架构师出方案并拆自包含任务、工程师按文件前缀并行实现、QA 按 AC 编号逐条给证据；单文件小需求自动走快速模式，不组队。当用户说「召唤软件开发团队」「dev-team」「研发团队」「组队开发」或输入 /dev-team、/dev-team-fast 时使用。",
+  "descriptionZh": "召唤一支由交付总监带队的软件开发团队：产品经理定需求与验收标准、架构师出方案并拆自包含任务、工程师按文件前缀并行实现、QA 按 AC 编号逐条给证据；单文件小需求自动走快速模式，不组队。",
+  "author": {
+    "name": "lenny"
+  },
+  "license": "MIT",
+  "keywords": [
+    "dev-team",
+    "软件开发团队",
+    "产品经理",
+    "架构师",
+    "工程师",
+    "QA",
+    "多智能体",
+    "subagent",
+    "团队编排"
+  ],
+  "category": "Workflow",
+  "tags": [
+    "team",
+    "workflow",
+    "subagent",
+    "code-review",
+    "testing"
+  ]
+}
